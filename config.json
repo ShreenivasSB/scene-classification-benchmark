@@ -1,0 +1,10 @@
+{
+  "seed": 42,
+  "batch_size": 128,
+  "threads": 6,
+  "epochs": 8,
+  "patience": 3,
+  "learning_rate": 0.001,
+  "image_size": 64,
+  "transfer_image_size": 128
+}
