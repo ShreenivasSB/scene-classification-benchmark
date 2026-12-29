@@ -1,0 +1,113 @@
+{
+  "model": "historical_keras",
+  "sample_count": 3000,
+  "parameters": 3601478,
+  "checkpoint_bytes": 43276440,
+  "metrics": {
+    "buildings": {
+      "precision": 0.8092105263157895,
+      "recall": 0.8443935926773455,
+      "f1-score": 0.826427771556551,
+      "support": 437.0
+    },
+    "forest": {
+      "precision": 0.9586056644880174,
+      "recall": 0.9282700421940928,
+      "f1-score": 0.9431939978563773,
+      "support": 474.0
+    },
+    "glacier": {
+      "precision": 0.8352490421455939,
+      "recall": 0.7884267631103075,
+      "f1-score": 0.8111627906976744,
+      "support": 553.0
+    },
+    "mountain": {
+      "precision": 0.8543478260869565,
+      "recall": 0.7485714285714286,
+      "f1-score": 0.7979695431472081,
+      "support": 525.0
+    },
+    "sea": {
+      "precision": 0.7815699658703071,
+      "recall": 0.8980392156862745,
+      "f1-score": 0.8357664233576643,
+      "support": 510.0
+    },
+    "street": {
+      "precision": 0.8491295938104448,
+      "recall": 0.8762475049900199,
+      "f1-score": 0.862475442043222,
+      "support": 501.0
+    },
+    "accuracy": 0.845,
+    "macro avg": {
+      "precision": 0.8480187697861848,
+      "recall": 0.847324757871578,
+      "f1-score": 0.8461659947764496,
+      "support": 3000.0
+    },
+    "weighted avg": {
+      "precision": 0.8474813410207916,
+      "recall": 0.845,
+      "f1-score": 0.8446903323127657,
+      "support": 3000.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      369,
+      3,
+      2,
+      4,
+      15,
+      44
+    ],
+    [
+      6,
+      440,
+      1,
+      4,
+      2,
+      21
+    ],
+    [
+      5,
+      4,
+      436,
+      49,
+      52,
+      7
+    ],
+    [
+      13,
+      4,
+      63,
+      393,
+      52,
+      0
+    ],
+    [
+      14,
+      5,
+      19,
+      8,
+      458,
+      6
+    ],
+    [
+      49,
+      3,
+      1,
+      2,
+      7,
+      439
+    ]
+  ],
+  "latency_ms_median": 29.94640002725646,
+  "latency_ms_p95": 40.62901491415687,
+  "latency_conditions": "CPU, 6 intra-op / 2 inter-op threads, batch 1, 20 warmups, 100 eager forwards incl. NumPy conversion",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "tensorflow_version": "2.20.0",
+  "caveat": "Original seg_test was used for validation and early stopping. Historical score is not an independent holdout."
+}

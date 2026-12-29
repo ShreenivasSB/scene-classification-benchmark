@@ -1,0 +1,51 @@
+{
+  "raw_counts": {
+    "seg_train": {
+      "buildings": 2191,
+      "forest": 2271,
+      "glacier": 2404,
+      "mountain": 2512,
+      "sea": 2274,
+      "street": 2382
+    },
+    "seg_test": {
+      "buildings": 437,
+      "forest": 474,
+      "glacier": 553,
+      "mountain": 525,
+      "sea": 510,
+      "street": 501
+    }
+  },
+  "split_counts": {
+    "train": {
+      "buildings": 1750,
+      "forest": 1815,
+      "glacier": 1918,
+      "mountain": 2003,
+      "sea": 1817,
+      "street": 1901
+    },
+    "validation": {
+      "buildings": 437,
+      "forest": 454,
+      "glacier": 480,
+      "mountain": 501,
+      "sea": 455,
+      "street": 475
+    },
+    "test": {
+      "buildings": 436,
+      "forest": 474,
+      "glacier": 552,
+      "mountain": 525,
+      "sea": 510,
+      "street": 500
+    }
+  },
+  "seed": 42,
+  "corrupt_count": 0,
+  "duplicate_groups_count": 18,
+  "cross_split_duplicates_count": 3,
+  "conflicting_labels_count": 13
+}

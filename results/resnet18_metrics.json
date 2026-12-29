@@ -1,0 +1,117 @@
+{
+  "model": "resnet18",
+  "checkpoint_epoch": 8,
+  "sample_count": 2997,
+  "metrics": {
+    "buildings": {
+      "precision": 0.9334916864608076,
+      "recall": 0.9013761467889908,
+      "f1-score": 0.9171528588098017,
+      "support": 436.0
+    },
+    "forest": {
+      "precision": 0.9936170212765958,
+      "recall": 0.9852320675105485,
+      "f1-score": 0.989406779661017,
+      "support": 474.0
+    },
+    "glacier": {
+      "precision": 0.8528301886792453,
+      "recall": 0.8188405797101449,
+      "f1-score": 0.8354898336414048,
+      "support": 552.0
+    },
+    "mountain": {
+      "precision": 0.8203266787658802,
+      "recall": 0.8609523809523809,
+      "f1-score": 0.8401486988847584,
+      "support": 525.0
+    },
+    "sea": {
+      "precision": 0.9455252918287937,
+      "recall": 0.9529411764705882,
+      "f1-score": 0.94921875,
+      "support": 510.0
+    },
+    "street": {
+      "precision": 0.9178082191780822,
+      "recall": 0.938,
+      "f1-score": 0.9277942631058358,
+      "support": 500.0
+    },
+    "accuracy": 0.9072405739072406,
+    "macro avg": {
+      "precision": 0.9105998476982341,
+      "recall": 0.9095570585721089,
+      "f1-score": 0.909868530683803,
+      "support": 2997.0
+    },
+    "weighted avg": {
+      "precision": 0.9077519593949867,
+      "recall": 0.9072405739072406,
+      "f1-score": 0.9072821518644868,
+      "support": 2997.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      393,
+      0,
+      1,
+      2,
+      2,
+      38
+    ],
+    [
+      0,
+      467,
+      3,
+      3,
+      1,
+      0
+    ],
+    [
+      1,
+      2,
+      452,
+      81,
+      13,
+      3
+    ],
+    [
+      0,
+      0,
+      64,
+      452,
+      8,
+      1
+    ],
+    [
+      3,
+      0,
+      10,
+      11,
+      486,
+      0
+    ],
+    [
+      24,
+      1,
+      0,
+      2,
+      4,
+      469
+    ]
+  ],
+  "parameters": 11179590,
+  "trainable_parameters": 3078,
+  "checkpoint_bytes": 44796107,
+  "device": "cpu",
+  "threads": 6,
+  "torch_version": "2.15.0+cpu",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "latency_ms_median": 15.909849957097322,
+  "latency_ms_p95": 45.62154500163159,
+  "latency_conditions": "batch 1, 20 warmups, 100 synchronized model-only forward passes; preprocessing excluded",
+  "image_size": 128
+}

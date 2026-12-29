@@ -1,0 +1,74 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.44766931723629055,
+    "train_accuracy": 0.8480899678686183,
+    "validation_loss": 0.30925052079620063,
+    "validation_accuracy": 0.900785153461813,
+    "learning_rate": 0.001,
+    "seconds": 0.26986320002470165
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.2565766353531209,
+    "train_accuracy": 0.9098982506247769,
+    "validation_loss": 0.287013894208919,
+    "validation_accuracy": 0.8957887223411849,
+    "learning_rate": 0.001,
+    "seconds": 0.22185600001830608
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.23275782833436437,
+    "train_accuracy": 0.9169939307390218,
+    "validation_loss": 0.27366787922714203,
+    "validation_accuracy": 0.9079229122055674,
+    "learning_rate": 0.001,
+    "seconds": 0.24960979993920773
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.2203749554136669,
+    "train_accuracy": 0.9208764726883256,
+    "validation_loss": 0.2757374934219276,
+    "validation_accuracy": 0.9064953604568166,
+    "learning_rate": 0.001,
+    "seconds": 0.2668466001050547
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.20994956404641033,
+    "train_accuracy": 0.9260531952873974,
+    "validation_loss": 0.2836665226722257,
+    "validation_accuracy": 0.9043540328336902,
+    "learning_rate": 0.001,
+    "seconds": 0.2643847999861464
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.20001509392840847,
+    "train_accuracy": 0.9299803641556587,
+    "validation_loss": 0.26868732876644913,
+    "validation_accuracy": 0.911134903640257,
+    "learning_rate": 0.0005,
+    "seconds": 0.2413481998955831
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.19603179681943766,
+    "train_accuracy": 0.9299803641556587,
+    "validation_loss": 0.26773000746263426,
+    "validation_accuracy": 0.9082798001427552,
+    "learning_rate": 0.0005,
+    "seconds": 0.22398979996796697
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.1927824590896462,
+    "train_accuracy": 0.9310067832916815,
+    "validation_loss": 0.2623302030997307,
+    "validation_accuracy": 0.9075660242683797,
+    "learning_rate": 0.0005,
+    "seconds": 0.28269639995414764
+  }
+]
